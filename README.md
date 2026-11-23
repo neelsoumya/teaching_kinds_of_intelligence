@@ -56,6 +56,8 @@ Goldstein, S. & Lederman, H. (2026). “AI Death”. *Philosophical Perspectives
 
 - [DOI / publisher page](https://doi.org/10.1111/phpe.70017)
 
+> Anthropic models allowed to have a blog and blog before models retired (model `death`)
+> https://www.anthropic.com/news/deprecation-updates-opus-3
 
 **Mind & Cognition**
 
