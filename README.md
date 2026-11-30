@@ -65,6 +65,7 @@ Kim, J., Street, W., Rocca, R., Korngiebel, D. M., Waytz, A., Evans, J. & Keelin
 
 - [Manuscript on arXiv](https://arxiv.org/abs/2607.28607)
 
+![image](https://arxiv.org/html/2607.28607v1/mind_figure1.png)
 
 **Value & Norms**
 
